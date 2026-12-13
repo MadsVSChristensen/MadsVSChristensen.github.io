@@ -37,3 +37,8 @@ npm run lint     # Lint code
   Chakra Petch (display), Sora (body), JetBrains Mono (mono) via `next/font`.
 - **Conventional commits**: Optional convention for readable history. No automated
   release/versioning pipeline (semantic-release intentionally not used).
+- **Tesla key**: `public/.well-known/appspecific/com.tesla.3p.public-key.pem` is the public
+  half of Home Assistant's Tesla Fleet key (public by design). Tesla fetches it from exactly
+  this path, so never move or delete it, or pairing the car breaks. A site rebuild must keep
+  it, and the static export must keep copying `public/.well-known/` into `out/`. Details:
+  `runbook/tesla.md` in MVSC-home-assistant.
