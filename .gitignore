@@ -13,6 +13,8 @@
 # misc
 .DS_Store
 *.pem
+# …except the Tesla Fleet PUBLIC key, which must be served (see CLAUDE.md → Tesla key)
+!public/.well-known/appspecific/com.tesla.3p.public-key.pem
 
 # debug
 npm-debug.log*
